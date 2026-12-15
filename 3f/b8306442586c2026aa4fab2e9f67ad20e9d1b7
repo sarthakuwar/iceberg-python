@@ -1,0 +1,21 @@
+pyiceberg/catalog/bigquery_metastore.py
+  s_53855e7ca7cadc::t_1829ab06fb109e 82
+tests/catalog/test_bigquery_metastore.py
+  s_53855e7ca7cadc::t_00259d137d6a74 207-221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3fb8306442586c2026aa4fab2e9f67ad20e9d1b7",
+  "prompts": {},
+  "sessions": {
+    "s_53855e7ca7cadc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ee639aca-aead-47bf-aa58-482953ee7422",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "sarthakuwar <kuwarsarthak711@gmail.com>"
+    }
+  }
+}
