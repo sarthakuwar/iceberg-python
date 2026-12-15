@@ -1,0 +1,19 @@
+mkdocs/docs/configuration.md
+  s_53855e7ca7cadc::t_6d855b320020c1 976,981-986,988-989
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ac4bccfefd199cfd79a8d7cb372494911f31ed84",
+  "prompts": {},
+  "sessions": {
+    "s_53855e7ca7cadc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ee639aca-aead-47bf-aa58-482953ee7422",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "sarthakuwar <kuwarsarthak711@gmail.com>"
+    }
+  }
+}
